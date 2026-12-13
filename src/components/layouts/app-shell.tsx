@@ -14,6 +14,7 @@ import {
   FileSpreadsheet,
   LayoutDashboard,
   LogOut,
+  Megaphone,
   Menu,
   Package,
   PackagePlus,
@@ -60,6 +61,7 @@ const navGroups: NavGroup[] = [
         permission: 'expiry:read',
       },
       { label: 'Notifications', href: '/notifications', icon: Bell },
+      { label: "What's new", href: '/whats-new', icon: Megaphone },
     ],
   },
   {

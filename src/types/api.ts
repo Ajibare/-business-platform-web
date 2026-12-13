@@ -548,3 +548,15 @@ export interface Sale {
   createdAt: string;
   lines: SaleLine[];
 }
+
+export interface Announcement {
+  id: string;
+  title: string;
+  body: string;
+  isPinned: boolean;
+  publishAt: string | null;
+  expiresAt: string | null;
+  createdAt: string;
+  readAt: string | null;
+  isRead: boolean;
+}
